@@ -49,6 +49,12 @@ class Barang {
             return false;
         }
 
+        // Validasi panjang kode maksimal 20 karakter
+        if (strlen($kode) > 20) {
+            return false;
+        }
+
+        // Validasi jumlah barang
         if (!is_numeric($jumlah) || $jumlah < 0) {
             return false;
         }
