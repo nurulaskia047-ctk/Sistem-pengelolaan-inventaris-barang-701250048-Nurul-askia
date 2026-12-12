@@ -29,3 +29,17 @@ TEKNOLOGI:
 - CSS
 - XAMPP
 - Git dan GitHub
+
+FITUR VALIDASI:
+1. Kode barang wajib diisi.
+2. Kode barang maksimal 20 karakter.
+3. Nama barang wajib diisi.
+4. Jumlah barang tidak boleh negatif.
+5. ID barang harus valid saat mengubah atau menghapus data.
+
+KONSEP PEMROGRAMAN:
+1. Class dan Object.
+2. Property dan Method.
+3. Encapsulation menggunakan private.
+4. Percabangan menggunakan if dan switch-case.
+5. Perulangan menggunakan while.
