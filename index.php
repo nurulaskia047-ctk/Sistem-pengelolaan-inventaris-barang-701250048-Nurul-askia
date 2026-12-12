@@ -105,6 +105,7 @@ function aman($data) {
 
     <header>
         <h1>Sistem Pengelolaan Inventaris Barang</h1>
+        <p>Aplikasi untuk mengelola data inventaris barang</p>
         <p>Aplikasi pencatatan dan pengelolaan data inventaris barang</p>
     </header>
 
